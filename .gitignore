@@ -1,0 +1,24 @@
+# ROS2 build artifacts
+ros2/build/
+ros2/install/
+ros2/log/
+
+# Python
+*.pyc
+*.pyo
+__pycache__/
+*.egg-info/
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db

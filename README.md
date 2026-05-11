@@ -49,7 +49,7 @@ ros2 launch geo_insight Demo_1.launch.py
 Open a browser and go to:
 
 ```
-http://172.18.49.86:8888
+http://local-device-ip:8888
 ```
 
-Click the **Takeoff** button to start the flight demo.
+Click the **Takeoff** up button to start the flight demo.
